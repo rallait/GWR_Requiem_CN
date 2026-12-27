@@ -1,4 +1,4 @@
-﻿ideas = {
+ideas = {
 	country = {
 		GWR_CN_goring_gcw_buff = {
 			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_goring_gcw_buff" }
