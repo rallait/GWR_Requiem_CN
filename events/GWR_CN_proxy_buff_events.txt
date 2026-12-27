@@ -1,0 +1,68 @@
+add_namespace = gwr_cn_proxy_buff
+
+country_event = {
+	id = gwr_cn_proxy_buff.1
+	title = gwr_cn_proxy_buff.1.t
+	desc = gwr_cn_proxy_buff.1.desc
+	picture = GFX_report_event_generic_sign_treaty1
+	is_triggered_only = yes
+	
+	option = {
+		name = gwr_cn_proxy_buff.1.a
+		set_global_flag = gwr_cn_proxy_buff
+		# 决议所需天数减半：days_remove = global.gwr_cn_days_N?N，未设置时回退原值
+		set_variable = { global.gwr_cn_days_3 = 2 }
+		set_variable = { global.gwr_cn_days_4 = 2 }
+		set_variable = { global.gwr_cn_days_5 = 3 }
+		set_variable = { global.gwr_cn_days_7 = 4 }
+		set_variable = { global.gwr_cn_days_10 = 5 }
+		set_variable = { global.gwr_cn_days_14 = 7 }
+		set_variable = { global.gwr_cn_days_15 = 8 }
+		set_variable = { global.gwr_cn_days_16 = 8 }
+		set_variable = { global.gwr_cn_days_18 = 9 }
+		set_variable = { global.gwr_cn_days_20 = 10 }
+		set_variable = { global.gwr_cn_days_21 = 11 }
+		set_variable = { global.gwr_cn_days_24 = 12 }
+		set_variable = { global.gwr_cn_days_25 = 13 }
+		set_variable = { global.gwr_cn_days_28 = 14 }
+		set_variable = { global.gwr_cn_days_30 = 15 }
+		set_variable = { global.gwr_cn_days_50 = 25 }
+		set_variable = { global.gwr_cn_days_60 = 30 }
+		set_variable = { global.gwr_cn_days_90 = 45 }
+		ai_chance = { factor = 0 }
+	}
+	option = {
+		name = gwr_cn_proxy_buff.1.b
+		ai_chance = { factor = 100 }
+	}
+}
+
+country_event = {
+	id = gwr_cn_proxy_buff.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event gwr_cn_proxy_buff.2" }
+	title = gwr_cn_proxy_buff.2.t
+	desc = gwr_cn_proxy_buff.2.desc
+	picture = GFX_report_event_generic_anti_air
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = gwr_cn_proxy_buff.2.a
+		ai_chance = { factor = 100 }
+	}
+}
+
+country_event = {
+	id = gwr_cn_proxy_buff.3
+	immediate = { log = "[GetDateText]: [Root.GetName]: event gwr_cn_proxy_buff.3" }
+	title = gwr_cn_proxy_buff.3.t
+	desc = gwr_cn_proxy_buff.3.desc
+	picture = GFX_report_event_generic_loading_truck
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = gwr_cn_proxy_buff.3.a
+		ai_chance = { factor = 100 }
+	}
+}

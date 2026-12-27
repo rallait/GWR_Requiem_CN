@@ -1,0 +1,124 @@
+focus_tree = {
+	id = GER_blankfocus
+	country = {
+		factor = 0
+	}
+	default = no
+}
+
+focus_tree = {
+	id = GGR_civil_war
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GGR
+		}
+	}
+	default = no
+	shared_focus = GGR_burgerkreig
+}
+
+
+focus_tree = {
+	id = GER_goering_main
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GER_GOR_the_great_purge
+	shared_focus = GGR_five_year_industrial_plan
+	shared_focus = GER_GOR_support_afrikaschild
+	shared_focus = GGR_finish_the_SS
+	shared_focus = GER_GOR_a_new_age_of_science
+	shared_focus = GGR_zero_plan
+	shared_focus = GGR_plan_A
+	shared_focus = GGR_plan_B
+	shared_focus = GER_GOR_war_plan_C_new
+	shared_focus = GER_GOR_the_schild_broken
+	shared_focus = GER_GOR_ofn_humiliated
+	shared_focus = GER_GOR_stalemate_in_afrika
+	shared_focus = GER_GOR_huttigs_betrayal
+}
+
+focus_tree = {
+	id = GGR_plan_0
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GGR_zero_plan
+}
+
+focus_tree = {
+	id = GGR_plan_A
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GGR_plan_A
+}
+
+focus_tree = {
+	id = GGR_plan_B
+	country = {
+		factor = 0
+		modifier = {
+			add = 100
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GGR_plan_B
+}
+
+focus_tree = {
+	id = GGR_military_foci
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GGR_finish_the_SS
+}
+
+focus_tree = {
+	id = GGR_italy_3_way_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GGR_a_war_on_3_fronts
+}
+
+focus_tree = {
+	id = GGR_war_plan_C_new
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = GER
+		}
+	}
+	default = no
+	shared_focus = GER_GOR_war_plan_C_new
+}

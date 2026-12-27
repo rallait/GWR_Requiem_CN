@@ -1,0 +1,22 @@
+﻿l_simp_chinese:
+# ============================================================
+# GWR Requiem 中文润色补丁 · 润色与整合：Rin
+# 本文件由 Rin 润色整理，保留署名，转载请注明出处
+# ============================================================
+ TNO_Cold_War_Victory_ID_100: "零号战争计划"
+ TNO_Cold_War_Victory_ID_101: "A号战争计划"
+ TNO_Cold_War_Victory_ID_102: "§e红色方案§!"
+ TNO_Cold_War_Victory_ID_103: "§i蓝色方案§!"
+ TNO_Cold_War_Victory_ID_104: "§*绿松石方案§!"
+ TNO_Cold_War_Victory_ID_105: "§w福尔贝克方案§!"
+ TNO_Cold_War_Victory_ID_106: "§K盖萨里克方案§!"
+ TNO_Cold_War_Victory_ID_107: "§h黑色方案§!"
+ TNO_Cold_War_Victory_ID_108: "§x黄昏方案§!"
+ TNO_Cold_War_Victory_ID_109: "§m洛克威尔方案§!"
+ TNO_Cold_War_Victory_ID_110: "§R国际背叛§!"
+ TNO_PEACE_POPUP_WAR_CONCLUSION_GORING: "为了§O追求军事荣耀§!，§Y[winning_country.GetNameWithFlag]§!已经击溃了§Y[losing_country.GetNameWithFlag]§![GetLoserAllies]。"
+ TNO_PEACE_POPUP_WAR_CONCLUSION_HUTTIG: "§Y[winning_country.GetNameWithFlag]§!残暴地终结了§Y汉斯·许蒂希§!的§e恐怖政权§!。"
+ TNO_PEACE_POPUP_WAR_FLAVOR_HUTTIG_NUCLEAR_BOMBING: "§V在尘世焚身之后，他将在地狱中永堕火海。§!"
+ TNO_PEACE_POPUP_WAR_CONCLUSION_GORING_OMSK:0 "§Y[winning_country.GetNameWithFlag]§!通过歼灭§Y[losing_country.GetNameWithFlag]§!，为§V第三次审判§!画上了句号。"
+ TNO_PEACE_POPUP_WAR_CONCLUSION_ISRAEL: "§V若真有神明存在，他也得向我祈求宽恕。§!"
+ TNO_PEACE_POPUP_WAR_FLAVOR_GORING_OMSK: "踏上复仇之路前，先掘好两座坟墓。"

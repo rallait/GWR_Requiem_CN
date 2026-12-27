@@ -1,0 +1,15 @@
+﻿l_simp_chinese:
+# ============================================================
+# GWR Requiem 中文润色补丁 · 润色与整合：Rin
+# 本文件由 Rin 润色整理，保留署名，转载请注明出处
+# ============================================================
+ RUSSIAN_ANARCHY_STATUS:0 "£GFX_TNO_game_rule_flag_RUS   俄罗斯战争迷雾"
+ RULE_OPTION_RUSSIAN_ANARCHY_ENABLED:0 "战争迷雾§G开启§!"
+ RULE_OPTION_RUSSIAN_ANARCHY_ENABLED_DESC:0 "在区域胜者§V出现§!之前，你几乎无法获知§B俄罗斯无政府地带§!内的任何动态。"
+ RULE_OPTION_RUSSIAN_ANARCHY_DISABLED:0 "战争迷雾§Y关闭§!"
+ RULE_OPTION_RUSSIAN_ANARCHY_DISABLED_DESC:0 "迷雾散去，四分五裂的§B俄罗斯§!将向全世界完整展现。"
+ MOSKOWIEN_ANARCHY_STATUS:0 "£GFX_TNO_game_rule_flag_MCW   莫斯科战争迷雾"
+ RULE_OPTION_MOSKOWIEN_ANARCHY_ENABLED:0 "战争迷雾§G开启§!"
+ RULE_OPTION_MOSKOWIEN_ANARCHY_ENABLED_DESC:0 "在胜者§V出现§!之前，你几乎无法获知崩溃后的§o莫斯科专员辖区§!内的任何动态。"
+ RULE_OPTION_MOSKOWIEN_ANARCHY_DISABLED:0 "战争迷雾§Y关闭§!"
+ RULE_OPTION_MOSKOWIEN_ANARCHY_DISABLED_DESC:0 "迷雾散去，四分五裂的§o莫斯科§!将向全世界完整展现。"

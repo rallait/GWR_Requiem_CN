@@ -1,0 +1,46 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			GER = {
+				country_event = {
+					id = gwr_cn_proxy_buff.1
+					days = 1
+				}
+			}
+		}
+	}
+	# GWR_CN: 「戈林的豪赌」兜底 —— 若 GCW 开局发放因故未生效，GGR 玩家在内战期间每日补发一次
+	on_daily_GGR = {
+		effect = {
+			if = {
+				limit = {
+					is_ai = no
+					has_global_flag = gwr_cn_proxy_buff
+					has_global_flag = german_civil_war
+					NOT = { has_idea = GWR_CN_goring_gcw_buff }
+				}
+				log = "[GetDateText]: [Root.GetName]: GWR_CN goring GCW buff applied by on_daily_GGR fallback"
+				add_ideas = GWR_CN_goring_gcw_buff
+				add_equipment_to_stockpile = {
+					type = infantry_equipment
+					amount = 2500
+					producer = GER
+				}
+				add_equipment_to_stockpile = {
+					type = support_equipment
+					amount = 250
+					producer = GER
+				}
+				hidden_effect = {
+					capital_scope = {
+						create_unit = {
+							division = "division_template = \"Infanterie-Division\" start_experience_factor = 0.2 start_equipment_factor = 0.5"
+							owner = PREV
+							count = 2
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,272 @@
+ideas = {
+	country = {
+		GWR_CN_goring_gcw_buff = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_goring_gcw_buff" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = GER_pride_in_our_fuhrer
+			modifier = {
+				army_attack_factor = 0.10
+				army_defence_factor = 0.10
+				army_org_regain = 0.25
+				planning_speed = 0.15
+			}
+		}
+		GWR_CN_gcw_levelled_flak_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_levelled_flak_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = GGR_building_the_AA_line
+			modifier = {
+				army_attack_factor = 0.25
+				army_infantry_attack_factor = 0.25
+				army_armor_attack_factor = 0.25
+				army_artillery_attack_factor = 0.25
+				planning_speed = 0.25
+				max_planning = 0.15
+				army_org_regain = 0.15
+			}
+		}
+		GWR_CN_gcw_plunder_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_plunder_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_wealth_seized
+			modifier = {
+				equipment_capture_factor = 1
+				industrial_capacity_factory = 0.5
+				production_factory_max_efficiency_factor = 0.3
+				local_resources_factor = 1
+				consumer_goods_factor = -0.5
+				attrition = -0.5
+				supply_consumption_factor = -0.5
+				resistance_target = -1
+				war_support_factor = 0.5
+			}
+		}
+		GWR_CN_gcw_rubble_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_rubble_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = GGR_germany_in_ruins
+			modifier = {
+				army_defence_factor = 0.25
+				army_infantry_defence_factor = 0.25
+				army_armor_defence_factor = 0.25
+				army_org_regain = 0.25
+				attrition = -0.25
+				supply_consumption_factor = -0.25
+			}
+		}
+		GWR_CN_gcw_mil_rally_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_rally_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_preparing_the_militias
+			modifier = {
+				army_infantry_attack_factor = 0.1
+				army_infantry_defence_factor = 0.1
+				army_org_regain = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_encourage_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_encourage_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_morale_bonus
+			modifier = {
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_glory_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_glory_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_army_good
+			modifier = {
+				army_attack_factor = 0.1
+				planning_speed = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_brave_sons_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_brave_sons_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_soldiers_marching
+			modifier = {
+				army_infantry_defence_factor = 0.15
+				army_org_regain = 0.15
+				army_morale_factor = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_swords_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_swords_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_artillery_regiments
+			modifier = {
+				army_artillery_attack_factor = 0.15
+				army_attack_factor = 0.05
+			}
+		}
+		GWR_CN_gcw_mil_fight_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_fight_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_unrestrained_troops
+			modifier = {
+				army_attack_factor = 0.15
+				army_defence_factor = 0.15
+				army_core_attack_factor = 0.1
+				army_core_defence_factor = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_tractor_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_tractor_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = GGR_armor_every_grenadier
+			modifier = {
+				army_armor_attack_factor = 0.3
+				army_armor_defence_factor = 0.25
+			}
+		}
+		GWR_CN_gcw_mil_breakfast_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_breakfast_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_rations
+			modifier = {
+				army_org_regain = 0.15
+				army_defence_factor = 0.1
+				army_morale_factor = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_homebrew_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_homebrew_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_black_market_arms
+			modifier = {
+				army_morale_factor = 0.2
+				army_org_regain = 0.15
+			}
+		}
+		GWR_CN_gcw_mil_spirit_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_spirit_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_infantry_bonus
+			modifier = {
+				army_infantry_attack_factor = 0.15
+				army_infantry_defence_factor = 0.15
+			}
+		}
+		GWR_CN_gcw_mil_commissar_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_commissar_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_frontline_commissars
+			modifier = {
+				army_core_attack_factor = 0.15
+				army_core_defence_factor = 0.15
+				army_org_regain = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_patriot_gun_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_patriot_gun_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_german_rifles
+			modifier = {
+				army_infantry_attack_factor = 0.2
+				army_infantry_defence_factor = 0.15
+				army_attack_factor = 0.1
+				army_defence_factor = 0.1
+				army_org_regain = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_factory_battalion_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_factory_battalion_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_fortified_factories
+			modifier = {
+				army_defence_factor = 0.2
+				army_infantry_defence_factor = 0.25
+				army_org_regain = 0.2
+				army_morale_factor = 0.15
+			}
+		}
+		GWR_CN_gcw_mil_exploit_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_exploit_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_acquire_tanks
+			modifier = {
+				equipment_capture_factor = 0.3
+				industrial_capacity_factory = 0.1
+				production_factory_max_efficiency_factor = 0.1
+			}
+		}
+		GWR_CN_gcw_mil_conversion_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_conversion_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_breakneck_industrialization
+			modifier = {
+				industrial_capacity_factory = 0.2
+				production_factory_efficiency_gain_factor = 0.25
+				production_factory_max_efficiency_factor = 0.15
+				line_change_production_efficiency_factor = 0.4
+				production_speed_buildings_factor = 0.2
+			}
+		}
+		GWR_CN_gcw_mil_pipeline_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_pipeline_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_production_armaments
+			modifier = {
+				industrial_capacity_factory = 0.2
+				production_factory_max_efficiency_factor = 0.2
+				production_factory_start_efficiency_factor = 0.3
+				line_change_production_efficiency_factor = 0.5
+			}
+		}
+		GWR_CN_gcw_mil_underground_idea = {
+			on_add = { log = "[GetDateText]: [Root.GetName]: on_add GWR_CN_gcw_mil_underground_idea" }
+			allowed = { always = no }
+			allowed_civil_war = { always = no }
+			removal_cost = -1
+			picture = generic_the_underground_state
+			modifier = {
+				industrial_capacity_factory = 0.15
+				production_factory_efficiency_gain_factor = 0.2
+				local_resources_factor = 0.1
+				production_speed_buildings_factor = 0.15
+			}
+		}
+	}
+}

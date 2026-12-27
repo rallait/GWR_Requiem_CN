@@ -1,0 +1,12 @@
+﻿l_simp_chinese:
+# ============================================================
+# GWR Requiem 中文润色补丁 · 润色与整合：Rin
+# 本文件由 Rin 润色整理，保留署名，转载请注明出处
+# ============================================================
+ DIPLOMACY_WAR_SECOND_SAW_DESC:0 "\n§w福尔贝克方案§!已经演化至新阶段：§Y[?TNOR_notifications_country_A_array^i.GetNameDef]§!向§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!正式开战，标志着§Y第二次南非战争§!正式开始。"
+ DIPLOMACY_WAR_FALL_VORBECK_DESC:0 "\n§Y[?TNOR_notifications_country_A_array^i.GetNameDefCap]§!向§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!开战，标志着§w福尔贝克方案§!正式开始。"
+ DIPLOMACY_WAR_FALL_ROT_DESC:0 "\n§Y[?TNOR_notifications_country_A_array^i.GetNameDefCap]§!越过了§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!的边界，标志着§e红色方案§!的开始。"
+ DIPLOMACY_WAR_FALL_BLAU_DESC:0 "\n§Y[?TNOR_notifications_country_A_array^i.GetNameDefCap]§!向§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!开战，标志着§i蓝色方案§!正式开始。"
+ DIPLOMACY_WAR_FALL_DAMMERUNG_DESC:0 "\n§Y[?TNOR_notifications_country_A_array^i.GetNameDefCap]§!向§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!开战，标志着§x黄昏方案§!正式开始。"
+ DIPLOMACY_WAR_FALL_ROCKWELL_DESC:0 "\n§Y[?TNOR_notifications_country_A_array^i.GetNameDefCap]§!向§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!开战，标志着§m洛克威尔方案§!正式开始。"
+ DIPLOMACY_WAR_FALL_SCHWARZ_DESC:0 "\n§Y[?TNOR_notifications_country_A_array^i.GetNameDefCap]§!向§Y[?TNOR_notifications_country_B_array^i.GetNameDef]§!开战，标志着§h黑色方案§!正式开始。"

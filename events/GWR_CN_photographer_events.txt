@@ -1,0 +1,59 @@
+add_namespace = gwr_cn_photographer
+
+# 致命泄密（goering_successor.4）后续：镇压线
+country_event = {
+	id = gwr_cn_photographer.1
+	immediate = { log = "[GetDateText]: [Root.GetName]: event gwr_cn_photographer.1" }
+	title = gwr_cn_photographer.1.t
+	desc = gwr_cn_photographer.1.desc
+	picture = GFX_report_event_GER_hermann_goering_intro
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = gwr_cn_photographer.1.a
+		add_political_power = -30
+		add_stability = 0.03
+	}
+	option = {
+		name = gwr_cn_photographer.1.b
+		add_stability = -0.05
+		add_war_support = 0.02
+		add_timed_idea = {
+			idea = GGR_student_agitations
+			days = 14
+		}
+	}
+}
+
+# 致命泄密（goering_successor.4）后续：放任线
+country_event = {
+	id = gwr_cn_photographer.2
+	immediate = { log = "[GetDateText]: [Root.GetName]: event gwr_cn_photographer.2" }
+	title = gwr_cn_photographer.2.t
+	desc = gwr_cn_photographer.2.desc
+	picture = GFX_report_event_generic_revolt
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = gwr_cn_photographer.2.a
+		add_political_power = -60
+		remove_ideas = GGR_student_agitations
+	}
+	option = {
+		name = gwr_cn_photographer.2.b
+		remove_ideas = GGR_student_agitations
+		add_stability = 0.04
+		add_war_support = -0.03
+	}
+	option = {
+		name = gwr_cn_photographer.2.c
+		add_stability = -0.06
+		add_war_support = 0.03
+		add_timed_idea = {
+			idea = GGR_student_agitations
+			days = 21
+		}
+	}
+}
