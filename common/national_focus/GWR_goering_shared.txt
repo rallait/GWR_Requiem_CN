@@ -1,4 +1,4 @@
-# Line numbers are an approximation at best, as code gets added they get moved around so be prepared to do some scrolling
+﻿# Line numbers are an approximation at best, as code gets added they get moved around so be prepared to do some scrolling
 # GREAT PURGE TREE: 16
 # SAF TREE: 506
 # ECONOMICS TREE: 1400
@@ -5588,6 +5588,7 @@ shared_focus = {
 	}
 	completion_reward = {
 		log = "[GetDateText]: [Root.GetName]: Focus GWR_CN_luftwaffe_old_guard"
+		add_ideas = GWR_CN_gcw_luftwaffe_idea
 		air_experience = 150
 		add_equipment_to_stockpile = {
 			type = jet_fighter_equipment_2
