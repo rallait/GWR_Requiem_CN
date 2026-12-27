@@ -20,7 +20,7 @@
 shared_focus = {
 	id = GER_GOR_the_great_purge
 	icon = GFX_focus_GGR_the_great_purge
-	cost = 1.00
+	cost = 3.00
 	x = 5
 	y = 0
 	allow_branch = {
@@ -50,7 +50,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_martial_law
 	icon = GFX_focus_generic_martial_law
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_the_great_purge
 	}
@@ -87,7 +87,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_crack_down_on_the_bankers
 	icon = GFX_focus_GGR_crack_down_on_bankers
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_martial_law
 	}
@@ -120,7 +120,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_nationalize_the_banks
 	icon = GFX_focus_GGR_nationalize_the_banks
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_crack_down_on_the_bankers
 	}
@@ -151,7 +151,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_a_bayonet_for_the_bankers
 	icon = GFX_focus_GGR_bayonets_for_bankers
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_nationalize_the_banks
 	}
@@ -190,7 +190,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_cage_the_students
 	icon = GFX_focus_GGR_cage_the_students
-	cost = 1.00
+	cost = 2.00
 	available = {
 		has_country_flag = GER_GOR_Protests
 	}
@@ -236,7 +236,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_round_up_dissidents
 	icon = GFX_focus_GGR_round_up_dissidents
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_crack_down_on_the_bankers
 	}
@@ -302,7 +302,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_a_bullet_for_the_traitors
 	icon = GFX_focus_GGR_a_bullet_for_the_traitors
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_round_up_dissidents
 	}
@@ -329,7 +329,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_school_militarization
 	icon = GFX_focus_GGR_school_militarisation
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_cage_the_students
 	}
@@ -364,7 +364,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_and_chains_for_the_thinkers
 	icon = GFX_focus_GGR_chains_for_the_thinkers
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_school_militarization
 	}
@@ -395,7 +395,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_faith_in_the_gun
 	icon = GFX_focus_GGR_faith_in_the_gun
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_a_bullet_for_the_traitors
 	}
@@ -487,7 +487,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_pride_in_the_fuhrer
 	icon = GFX_focus_GGR_pride_for_the_fuhrer
-	cost = 1.00
+	cost = 2.00
 	prerequisite = {
 		focus = GER_GOR_faith_in_the_gun
 	}
@@ -1803,7 +1803,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_against_the_USAF
 	icon = GFX_focus_GER_planes_imperial
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_army_group_afrika
 	}
@@ -1889,7 +1889,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_boots_on_the_ground
 	icon = GFX_focus_generic_army_focus_red
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_army_group_afrika
 	}
@@ -1944,7 +1944,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_panzer_against_tank
 	icon = GFX_focus_generic_industry_tanks_green
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_army_group_afrika
 	}
@@ -2100,7 +2100,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_enforce_a_naval_quarantine
 	icon = GFX_focus_USA_ready_the_fleets
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_against_the_USAF
 		focus = GER_GOR_boots_on_the_ground
@@ -2145,7 +2145,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_negotiate_only_in_pretoria
 	icon = GFX_focus_GER_german_friends
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_enforce_a_naval_quarantine
 	}
@@ -3718,7 +3718,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_mushroom_cloud_over_bouhlerstadt
 	icon = GFX_focus_GGR_huttig_nuclear_bombing
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_develop_mauritius_and_reunion
 	}
@@ -4068,7 +4068,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_five_year_industrial_plan
 	icon = GFX_focus_goal_GER_five_year_plan
-	cost = 1.00
+	cost = 2
 	allow_branch = {
 		has_country_flag = GGR_economy_tree
 	}
@@ -4108,7 +4108,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_repurpose_civilian_factories
 	icon = GFX_focus_generic_houses_to_factories
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_five_year_industrial_plan
 	}
@@ -4149,7 +4149,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_destroy_treacherous_architecture
 	icon = GFX_focus_GER_monuments_great_war
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_repurpose_civilian_factories
 	}
@@ -4196,7 +4196,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_defund_the_kriegsmarine
 	icon = GFX_focus_generic_subdue_the_navy
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_destroy_treacherous_architecture
 	}
@@ -4239,7 +4239,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_excess_slave_nationalisation
 	icon = GFX_focus_generic_labor
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_repurpose_civilian_factories
 	}
@@ -4282,7 +4282,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_total_exploitation_of_the_flesh
 	icon = GFX_focus_VYT_Gulag_Industry
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_excess_slave_nationalisation
 	}
@@ -4343,7 +4343,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_reposses_personal_slaves
 	icon = GFX_focus_GER_Reposess_personal_slaves
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_excess_slave_nationalisation
 	}
@@ -4382,7 +4382,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_even_more_austerity
 	icon = GFX_focus_generic_fiscal_austerity
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_water_down_the_wine
 		focus = GGR_total_exploitation_of_the_flesh
@@ -4433,7 +4433,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_new_german_industries
 	icon = GFX_focus_GER_nazi_industrial_development
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_defund_the_kriegsmarine
 	}
@@ -4483,7 +4483,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_utilise_foreign_labor
 	icon = GFX_focus_GER_Utilize_Foreign_Labor
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_repurpose_civilian_factories
 	}
@@ -4526,7 +4526,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_water_down_the_wine
 	icon = GFX_focus_GER_Water_down_the_Wine
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_utilise_foreign_labor
 	}
@@ -4561,7 +4561,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_work_for_freedom
 	icon = GFX_focus_GER_mass_reinforcement
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_reposses_personal_slaves
 		focus = GGR_water_down_the_wine
@@ -4604,7 +4604,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_showing_our_best_side
 	icon = GFX_focus_GER_german_friends
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_water_down_the_wine
 	}
@@ -4647,7 +4647,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_work_the_blood
 	icon = GFX_focus_generic_soldier_whipping
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_new_german_industries
 		focus = GGR_even_more_austerity
@@ -4686,7 +4686,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_reform_the_financial_sector
 	icon = GFX_focus_MCW_rely_on_the_budget
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_five_year_industrial_plan
 	}
@@ -4723,7 +4723,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_find_the_cash
 	icon = GFX_focus_generic_gold_coins
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_reform_the_financial_sector
 	}
@@ -4766,7 +4766,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_cut_the_excess
 	icon = GFX_focus_generic_prepare_the_blackmail
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_find_the_cash
 	}
@@ -4809,7 +4809,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_refreshing_new_idea
 	icon = GFX_focus_generic_pay_wages
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_cut_the_excess
 	}
@@ -4850,7 +4850,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_tax_em_all
 	icon = GFX_focus_generic_economic_opportunity
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_refreshing_new_idea
 	}
@@ -4891,7 +4891,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_work_the_banks
 	icon = GFX_focus_MCW_watch_on_the_volga
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_tax_em_all
 	}
@@ -6799,7 +6799,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_military_garbage_chute
 	icon = GFX_focus_GER_military_garbage
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_you_brought_this_on_yourself
 	}
@@ -6844,7 +6844,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_military_fortress
 	icon = GFX_focus_GGR_the_military_fortress
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_you_brought_this_on_yourself
 	}
@@ -6952,7 +6952,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_like_sheep_to_the_slaughter
 	icon = GFX_focus_GER_great_wave
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_you_brought_this_on_yourself
 	}
@@ -7103,7 +7103,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_german_bulldozer
 	icon = GFX_focus_GER_expand_frontier
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_henry
 	}
@@ -7184,7 +7184,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_dont_question_your_orders
 	icon = GFX_focus_generic_our_loyal_sons
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_german_bulldozer
 	}
@@ -7264,7 +7264,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_shoot_on_sight
 	icon = GFX_focus_generic_desolation
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_dont_question_your_orders
 	}
@@ -7308,7 +7308,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_not_one_step_back
 	icon = GFX_focus_generic_keep_generals_on_a_leash
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_shoot_on_sight
 	}
@@ -7458,7 +7458,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_ship_them_aid
 	icon = GFX_focus_generic_the_best_guns_money_can_buy
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_call_for_help
 	}
@@ -7535,7 +7535,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_luftwaffe_reinforcements
 	icon = GFX_focus_GER_lufthansa
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_ship_them_aid
 	}
@@ -7628,7 +7628,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_break_the_kessel
 	icon = GFX_focus_generic_desolation
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_luftwaffe_reinforcements
 	}
@@ -7797,7 +7797,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_tamed_volga
 	icon = GFX_focus_MCW_die_grenzwacht_im_osten
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_not_one_step_back
 		focus = GGR_break_the_kessel
@@ -7892,7 +7892,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_scrounge_up_an_administration
 	icon = GFX_focus_MCW_watch_on_the_volga
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_tamed_volga
 	}
@@ -8026,7 +8026,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fuhrer_directive_76
 	icon = GFX_focus_generic_paperwork_1
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_rurik
 	}
@@ -8071,7 +8071,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_5_steps_ahead
 	icon = GFX_focus_generic_new_radar_systems
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fuhrer_directive_76
 	}
@@ -8138,7 +8138,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_blitz_the_open_fields
 	icon = GFX_focus_generic_tank_grain_field
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fuhrer_directive_76
 	}
@@ -8252,7 +8252,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_burn_the_promises
 	icon = GFX_focus_generic_burn_the_blacklist
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_ukraine_aflame
 	}
@@ -8282,7 +8282,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_empower_the_german_minority
 	icon = GFX_focus_GER_german_friends
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_ukraine_aflame
 	}
@@ -8322,7 +8322,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_burn_the_golden_fields
 	icon = GFX_focus_generic_burn_it_down
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_ukraine_aflame
 	}
@@ -9178,7 +9178,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_all_according_to_plan
 	icon = GFX_focus_GER_reform_fascism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_we_should_have_thought_this_through
 		focus = GGR_nothing_to_worry_about
@@ -9213,7 +9213,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_know_your_place
 	icon = GFX_focus_generic_stamp_down_on_partisans
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_all_according_to_plan
 	}
@@ -9340,7 +9340,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_breadbasket_once_again
 	icon = GFX_focus_generic_a_new_dawn
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_know_your_place
 		focus = GGR_no_one_could_have_predicted_this
@@ -9474,7 +9474,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_norways_place_in_the_reich
 	icon = GFX_focus_GER_norways_place_in_the_reich
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_nordlicht
 	}
@@ -9674,7 +9674,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_northern_armies
 	icon = GFX_focus_MAG_charge
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_norways_place_in_the_reich
 	}
@@ -9737,7 +9737,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_northern_fleets
 	icon = GFX_focus_GER_fleet_pride
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_northern_armies
 	}
@@ -9834,7 +9834,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_ready_the_fleet
 	icon = GFX_focus_USA_ready_the_fleets
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_nordlicht
 	}
@@ -9904,7 +9904,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_contact_the_hardliners
 	icon = GFX_focus_generic_national_socialism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_ready_the_fleet
 	}
@@ -9950,7 +9950,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_helicopters_over_the_baltic
 	icon = GFX_focus_generic_helicopter_2
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_contact_the_hardliners
 	}
@@ -10012,7 +10012,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_danish_missile_bases
 	icon = GFX_focus_JAP_rocketry
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_ready_the_fleet
 	}
@@ -10142,7 +10142,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_only_the_most_loyal_collaborators
 	icon = GFX_focus_BRG_absolute_loyalty
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_teaching_a_lesson
 	}
@@ -10234,7 +10234,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_north_sea_oil
 	icon = GFX_focus_generic_subcontinental_oil
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_only_the_most_loyal_collaborators
 		focus = GGR_northern_fleets
@@ -10298,7 +10298,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_isolating_the_swedes
 	icon = GFX_focus_generic_snuff_out_liberalism
-	cost = 1.00
+	cost = 2
 
 	prerequisite = {
 		focus = GGR_only_the_most_loyal_collaborators
@@ -11061,7 +11061,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_phase_four_cleanup
 	icon = GFX_focus_GER_Phase_Four_Cleanup
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_phase_three_breaktrough
 	}
@@ -11102,7 +11102,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_recognizing_danger
 	icon = GFX_focus_generic_riot_police_1
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_phase_four_cleanup
 	}
@@ -11144,7 +11144,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_integration
 	icon = GFX_focus_COG_our_friends_in_switzerland
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_phase_four_cleanup
 	}
@@ -11196,7 +11196,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_occupation
 	icon = GFX_focus_generic_unite_the_garrison
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_phase_four_cleanup
 	}
@@ -11337,7 +11337,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_southward_military_migration
 	icon = GFX_focus_generic_bad_expansionism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_phase_four_cleanup
 	}
@@ -11916,7 +11916,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_occupation_is_tiring_work
 	icon = GFX_focus_generic_riot_police_1
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_quick_war
 	}
@@ -11960,7 +11960,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_grip_tightens
 	icon = GFX_focus_goal_generic_political_pressure
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_quick_war
 	}
@@ -11994,7 +11994,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_gateway_to_the_balkans
 	icon = GFX_focus_GER_balkan_initiative
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_quick_war
 	}
@@ -12278,7 +12278,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_carpathian_fortress
 	icon = GFX_focus_generic_mountains
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_tepes
 	}
@@ -12323,7 +12323,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_through_them
 	icon = GFX_focus_GER_goal_Through_them
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_carpathian_fortress
 	}
@@ -12370,7 +12370,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_around_them
 	icon = GFX_focus_GER_goal_Around_them
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_carpathian_fortress
 	}
@@ -12421,7 +12421,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fragile_handle_with_care
 	icon = GFX_focus_GER_Boxes_Fragile
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_through_them
 		focus = GGR_around_them
@@ -12479,7 +12479,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_search_the_archives
 	icon = GFX_focus_generic_close_the_book
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_through_them
 		focus = GGR_around_them
@@ -12594,7 +12594,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_keep_the_momentum
 	icon = GFX_focus_generic_attack
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_traitors_fate
 	}
@@ -12630,7 +12630,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_german_administration
 	icon = GFX_focus_generic_our_loyal_sons
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_traitors_fate
 	}
@@ -12674,7 +12674,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_collaborators_in_high_places
 	icon = GFX_focus_BRG_absolute_loyalty
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_traitors_fate
 	}
@@ -12738,7 +12738,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_lifeblood_of_the_reich
 	icon = GFX_focus_generic_subcontinental_oil
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_traitors_fate
 	}
@@ -13914,7 +13914,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_norwegian_remilitarization
 	icon = GFX_focus_GER_CN_invite_the_minors
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_hansa
 	}
@@ -14082,7 +14082,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_encourage_norwegian_divisions
 	icon = GFX_focus_generic_army_focus_red
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_norwegian_remilitarization
 	}
@@ -14139,7 +14139,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_blockade_the_north_sea
 	icon = GFX_focus_generic_battleship
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_norwegian_remilitarization
 	}
@@ -14192,7 +14192,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_lessons_from_switzerland
 	icon = GFX_focus_COG_our_friends_in_switzerland
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_hansa
 	}
@@ -14291,7 +14291,7 @@ shared_focus = {
 	mutually_exclusive = {
 		focus = GGR_lessons_from_switzerland
 	}
-	cost = 1.00
+	cost = 2
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -14366,7 +14366,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_prepare_the_marines
 	icon = GFX_focus_GER_Atlantic_Veterans
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_hansa
 	}
@@ -14423,7 +14423,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_keep_our_direction_unclear
 	icon = GFX_focus_generic_spy
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_prepare_the_marines
 	}
@@ -14527,7 +14527,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_scandinavian_liberation
 	icon = GFX_focus_generic_snuff_out_liberalism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_brother_war
 	}
@@ -14574,7 +14574,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_aryan_divisions
 	icon = GFX_focus_generic_national_socialist_male
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_scandinavian_liberation
 	}
@@ -14622,7 +14622,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_send_them_home
 	icon = GFX_focus_generic_traditional_roles
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_scandinavian_liberation
 	}
@@ -14660,7 +14660,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_expand_the_northern_mines
 	icon = GFX_focus_GGR_expand_the_northern_mines
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_scandinavian_liberation
 	}
@@ -14811,7 +14811,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_tactical_location
 	icon = GFX_focus_GGR_dust_off_the_bookshelves
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_lapland
 	}
@@ -14861,7 +14861,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_dangerous_foe
 	icon = GFX_focus_ONG_finnish_air_support
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_lapland
 	}
@@ -14911,7 +14911,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_naval_manoeuvring
 	icon = GFX_focus_generic_battleship
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_tactical_location
 	}
@@ -14954,7 +14954,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_seize_aland
 	icon = GFX_focus_generic_bad_expansionism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_naval_manoeuvring
 	}
@@ -15047,7 +15047,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_maximize_air_efficiency
 	icon = GFX_focus_ANG_dedicated_air_crews
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_tactical_location
 	}
@@ -15095,7 +15095,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_new_perspective
 	icon = GFX_focus_GGR_a_new_perspective
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_dangerous_foe
 	}
@@ -15142,7 +15142,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_russian_mercenaries
 	icon = GFX_focus_GGR_russian_mercenaries
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_new_perspective
 	}
@@ -15271,7 +15271,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_specialized_artillery
 	icon = GFX_focus_MAG_superior_firepower
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_dangerous_foe
 	}
@@ -15452,7 +15452,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_rush_to_the_landing_point
 	icon = GFX_focus_ITA_OLD_total_transport
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_offer_them_a_choice
 	}
@@ -15529,7 +15529,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_blocker_battalions
 	icon = GFX_focus_generic_traitors_in_the_army
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_offer_them_a_choice
 	}
@@ -15700,7 +15700,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_towards_sweden
 	icon = GFX_focus_GER_Towards_Sweden
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_chance_for_redemption
 	}
@@ -15782,7 +15782,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_northern_tank_experiments
 	icon = GFX_focus_MAG_maneuver_warfare
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_towards_sweden
 	}
@@ -15817,7 +15817,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_towards_russia
 	icon = GFX_focus_generic_orthographic_russia
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_a_chance_for_redemption
 	}
@@ -15955,7 +15955,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_extend_the_ostwall
 	icon = GFX_focus_generic_diplomacy_defense
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_towards_russia
 	}
@@ -16165,7 +16165,7 @@ shared_focus = {
 	relative_position_id = GGR_operationsealionii_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_operationsealionii_new }
 	available = {
@@ -16202,7 +16202,7 @@ shared_focus = {
 	relative_position_id = GGR_planningthereturn_new
 	x = -3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_planningthereturn_new }
 	available = {
@@ -16264,7 +16264,7 @@ shared_focus = {
 	relative_position_id = GGR_readythekriegsmarine_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_england = yes
 	}
@@ -16309,7 +16309,7 @@ shared_focus = {
 	relative_position_id = GGR_readythekriegsmarine_new
 	x = 2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_readythekriegsmarine_new }
 	available = {
@@ -16352,7 +16352,7 @@ shared_focus = {
 	relative_position_id = GGR_readythekriegsmarine_new
 	x = -2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_readythekriegsmarine_new }
 	available = {
@@ -16395,7 +16395,7 @@ shared_focus = {
 	relative_position_id = GGR_sendoutthewolves_new
 	x = 3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_fightingonthebeaches_new focus = GGR_sendoutthewolves_new focus = GGR_convoyescortdoctrine_new }
 	mutually_exclusive = { focus = GGR_slowandsteady_new }
@@ -16463,7 +16463,7 @@ shared_focus = {
 	relative_position_id = GGR_convoyescortdoctrine_new
 	x = -3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_fightingonthebeaches_new focus = GGR_sendoutthewolves_new focus = GGR_convoyescortdoctrine_new }
 	mutually_exclusive = { focus = GGR_fullsteamahead_new }
@@ -16541,7 +16541,7 @@ shared_focus = {
 	relative_position_id = GGR_slowandsteady_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_slowandsteady_new }
 	available = {
@@ -16644,7 +16644,7 @@ shared_focus = {
 	relative_position_id = GGR_planningthereturn_new
 	x = 3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_planningthereturn_new }
 	available = {
@@ -16695,7 +16695,7 @@ shared_focus = {
 	relative_position_id = GGR_fallleibwache_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_fallleibwache_new }
 	ai_will_do = {
@@ -16742,7 +16742,7 @@ shared_focus = {
 	relative_position_id = GGR_contacttheholdouts_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_contacttheholdouts_new }
 	ai_will_do = {
@@ -16815,7 +16815,7 @@ shared_focus = {
 	relative_position_id = GGR_contacttheholdouts_new
 	x = 2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_contacttheholdouts_new }
 	ai_will_do = {
@@ -16888,7 +16888,7 @@ shared_focus = {
 	relative_position_id = GGR_contacttheholdouts_new
 	x = -2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_contacttheholdouts_new }
 	ai_will_do = {
@@ -16949,7 +16949,7 @@ shared_focus = {
 	relative_position_id = GGR_aloyal5thcolumn_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = {
 		focus = GGR_aloyal5thcolumn_new
@@ -18436,7 +18436,7 @@ shared_focus = {
 	relative_position_id = GGR_bombsoverbigben_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = {
         focus = GGR_bombsoverbigben_new
@@ -18523,7 +18523,7 @@ shared_focus = {
 	relative_position_id = GGR_thesecondsurrender_new
 	x = 2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_thesecondsurrender_new }
 	ai_will_do = {
@@ -18561,7 +18561,7 @@ shared_focus = {
 	relative_position_id = GGR_lootthevaults_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_lootthevaults_new }
 	ai_will_do = {
@@ -18664,7 +18664,7 @@ shared_focus = {
 	relative_position_id = GGR_stranglethepartisans_new
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_stranglethepartisans_new }
 	ai_will_do = {
@@ -18848,7 +18848,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_incite_irish_tensions_new
 	icon = GFX_focus_WAL_support_our_irish_friends
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_case_cerdic_new
 		focus = GGR_case_cerdic_collabs
@@ -18957,7 +18957,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_conquer_the_isles_new
 	icon = GFX_focus_SCO_Bleeding_Britain
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_incite_irish_tensions_new
 	}
@@ -19106,7 +19106,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_new_union_new
 	icon = GFX_focus_GER_swastika_in_front_of_sun
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_conquer_the_isles_new
 	}
@@ -19223,7 +19223,7 @@ shared_focus = {
 	relative_position_id = GGR_operationsealionii
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_operationsealionii }
 	available = {
@@ -19264,7 +19264,7 @@ shared_focus = {
 	relative_position_id = GGR_planningthereturn
 	x = -3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_planningthereturn }
 	available = {
@@ -19330,7 +19330,7 @@ shared_focus = {
 	relative_position_id = GGR_readythekriegsmarine
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_england = yes
 	}
@@ -19379,7 +19379,7 @@ shared_focus = {
 	relative_position_id = GGR_readythekriegsmarine
 	x = 2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_readythekriegsmarine }
 	available = {
@@ -19426,7 +19426,7 @@ shared_focus = {
 	relative_position_id = GGR_readythekriegsmarine
 	x = -2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_readythekriegsmarine }
 	available = {
@@ -19473,7 +19473,7 @@ shared_focus = {
 	relative_position_id = GGR_sendoutthewolves
 	x = 3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_fightingonthebeaches focus = GGR_sendoutthewolves focus = GGR_convoyescortdoctrine }
 	mutually_exclusive = { focus = GGR_slowandsteady }
@@ -19545,7 +19545,7 @@ shared_focus = {
 	relative_position_id = GGR_convoyescortdoctrine
 	x = -3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_fightingonthebeaches focus = GGR_sendoutthewolves focus = GGR_convoyescortdoctrine }
 	mutually_exclusive = { focus = GGR_fullsteamahead }
@@ -19627,7 +19627,7 @@ shared_focus = {
 	relative_position_id = GGR_slowandsteady
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_slowandsteady}
 	available = {
@@ -19734,7 +19734,7 @@ shared_focus = {
 	relative_position_id = GGR_planningthereturn
 	x = 3
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_planningthereturn }
 	available = {
@@ -19778,7 +19778,7 @@ shared_focus = {
 	relative_position_id = GGR_fallleibwache
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_fallleibwache }
 	ai_will_do = {
@@ -19832,7 +19832,7 @@ shared_focus = {
 	relative_position_id = GGR_contacttheholdouts
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_contacttheholdouts }
 	ai_will_do = {
@@ -19907,7 +19907,7 @@ shared_focus = {
 	relative_position_id = GGR_contacttheholdouts
 	x = 2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_contacttheholdouts }
 	ai_will_do = {
@@ -19982,7 +19982,7 @@ shared_focus = {
 	relative_position_id = GGR_contacttheholdouts
 	x = -2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_contacttheholdouts }
 	ai_will_do = {
@@ -20045,7 +20045,7 @@ shared_focus = {
 	relative_position_id = GGR_aloyal5thcolumn
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = {
 		focus = GGR_aloyal5thcolumn
@@ -21036,7 +21036,7 @@ shared_focus = {
 	relative_position_id = GGR_bombsoverbigben
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_bombsoverbigben }
 	ai_will_do = {
@@ -21083,7 +21083,7 @@ shared_focus = {
 	relative_position_id = GGR_thesecondsurrender
 	x = 2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_thesecondsurrender }
 	ai_will_do = {
@@ -21119,7 +21119,7 @@ shared_focus = {
 	relative_position_id = GGR_lootthevaults
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_lootthevaults }
 	ai_will_do = {
@@ -21179,7 +21179,7 @@ shared_focus = {
 	relative_position_id = GGR_thesecondsurrender
 	x = -2
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_thesecondsurrender }
 	ai_will_do = {
@@ -21215,7 +21215,7 @@ shared_focus = {
 	relative_position_id = GGR_disposeoftherabble
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_disposeoftherabble }
 	ai_will_do = {
@@ -21333,7 +21333,7 @@ shared_focus = {
 	}
 	x = 0
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_operationsealion2 }
 	mutually_exclusive = { focus = GGR_ourgreatenglishfriends }
@@ -21383,7 +21383,7 @@ shared_focus = {
 
 	x = 4
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_operationsealion2 }
 	mutually_exclusive = { focus = GGR_outofgovernment }
@@ -21431,7 +21431,7 @@ shared_focus = {
 	relative_position_id = GGR_operationsealion2
 	x = -4
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_operationsealion2 }
 	ai_will_do = {
@@ -21487,7 +21487,7 @@ shared_focus = {
 	relative_position_id = GGR_thebatteredgarrison
 	x = -1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_thebatteredgarrison }
 	ai_will_do = {
@@ -21533,7 +21533,7 @@ shared_focus = {
 	relative_position_id = GGR_thebatteredgarrison
 	x = 1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_thebatteredgarrison }
 	ai_will_do = {
@@ -21574,7 +21574,7 @@ shared_focus = {
 	relative_position_id = GGR_ourgreatenglishfriends
 	x = 0
 	y = 2
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_ourgreatenglishfriends }
 	ai_will_do = {
@@ -21615,7 +21615,7 @@ shared_focus = {
 	relative_position_id = GGR_ourgreatenglishfriends
 	x = 1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_ourgreatenglishfriends }
 	ai_will_do = {
@@ -21656,7 +21656,7 @@ shared_focus = {
 	relative_position_id = GGR_ourgreatenglishfriends
 	x = -1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_ourgreatenglishfriends }
 	ai_will_do = {
@@ -21719,7 +21719,7 @@ shared_focus = {
 	relative_position_id = GGR_outofgovernment
 	x = -1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_outofgovernment }
 	ai_will_do = {
@@ -21765,7 +21765,7 @@ shared_focus = {
 	relative_position_id = GGR_outofgovernment
 	x = 0
 	y = 2
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	ai_will_do = {
 		factor = 2
@@ -22659,7 +22659,7 @@ shared_focus = {
 	relative_position_id = GGR_letthebombsfall
 	x = 0
 	y = 2
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	available = {
 		NOT = {
@@ -22715,7 +22715,7 @@ shared_focus = {
 	relative_position_id = GGR_thebatteredgarrison
 	x = 0
 	y = 2
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_thebatteredgarrison }
 	ai_will_do = {
@@ -22845,7 +22845,7 @@ shared_focus = {
 	relative_position_id = GGR_outofgovernment
 	x = 1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_outofgovernment }
 	ai_will_do = {
@@ -22897,7 +22897,7 @@ shared_focus = {
 	relative_position_id = GGR_the2ndsurrender
 	x = -4
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_the2ndsurrender }
 	ai_will_do = {
@@ -22944,7 +22944,7 @@ shared_focus = {
 	relative_position_id = GGR_letthebombsfall
 	x = -1
 	y = 1
-	cost = 1.00
+	cost = 2
 	available_if_capitulated = yes
 	prerequisite = { focus = GGR_letthebombsfall }
 	ai_will_do = {
@@ -23084,7 +23084,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_infiltrate_scotland
 	icon = GFX_focus_SCO_a_look_inside_scotland
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_case_cerdic
 	}
@@ -23151,7 +23151,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_incite_irish_tensions
 	icon = GFX_focus_WAL_support_our_irish_friends
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_case_cerdic
 	}
@@ -23256,7 +23256,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_cut_off_the_dragons_tail
 	icon = GFX_focus_generic_fix_bayonets
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_case_cerdic
 	}
@@ -23306,7 +23306,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_conquer_the_isles
 	icon = GFX_focus_SCO_Bleeding_Britain
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_cut_off_the_dragons_tail
 		focus = GGR_infiltrate_scotland
@@ -23599,7 +23599,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_new_union
 	icon = GFX_focus_GER_swastika_in_front_of_sun
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_conquer_the_isles
 	}
@@ -24215,7 +24215,7 @@ shared_focus = {
 shared_focus = {
     id = GGR_strike_from_madagascar
     icon = GFX_focus_GGR_strike_from_madagascar
-	cost = 1.00
+	cost = 2
 
     available = {
 		GGR_not_invaded_africa = yes
@@ -24269,7 +24269,7 @@ shared_focus = {
 shared_focus = {
     id = GGR_strike_from_the_center
     icon = GFX_focus_GGR_strike_from_the_center
-	cost = 1.00
+	cost = 2
 
     available = {
 		GGR_not_invaded_africa = yes
@@ -24360,7 +24360,7 @@ shared_focus = {
 shared_focus = {
     id = GGR_strike_from_the_south
     icon = GFX_focus_GGR_strike_from_the_south
-	cost = 1.00
+	cost = 2
 
     available = {
 		GGR_not_invaded_africa = yes
@@ -24421,7 +24421,7 @@ shared_focus = {
 shared_focus = {
     id = GGR_strike_from_morocco
     icon = GFX_focus_GGR_strike_from_morocco
-	cost = 1.00
+	cost = 2
 
     available = {
 		GGR_not_invaded_africa = yes
@@ -24475,7 +24475,7 @@ shared_focus = {
 shared_focus = {
     id = GGR_strike_from_wherever_else_we_can
     icon = GFX_focus_GER_pakt_wargames
-	cost = 1.00
+	cost = 2
 
     prerequisite = {
         focus = GGR_strike_from_madagascar
@@ -24923,7 +24923,7 @@ shared_focus = {
 shared_focus = {
     id = GGR_fortify_our_holdings
     icon = GFX_focus_GGR_the_military_fortress
-	cost = 1.00
+	cost = 2
 
 	available = {
 		custom_trigger_tooltip = {
@@ -25474,7 +25474,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_operation_antonio
 	icon = GFX_focus_GER_goal_Operation_Antonio
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_blau
 	}
@@ -25583,7 +25583,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_keep_the_ofn_at_bay
 	icon = GFX_focus_GER_spheres_of_influence
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_antonio
 	}
@@ -25628,7 +25628,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_agitate_anti_spanish_sentiment
 	icon = GFX_focus_GER_goal_Anti_Spanish_Sentiment
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_antonio
 	}
@@ -25693,7 +25693,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_making_an_entrance
 	icon = GFX_focus_generic_kick_down_the_door
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_antonio
 	}
@@ -25783,7 +25783,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_reorganize_france
 	icon = GFX_focus_GER_rebuild_france
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_blau
 	}
@@ -25831,7 +25831,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_operation_philip
 	icon = GFX_focus_GER_goal_Operation_Philip
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_blau
 	}
@@ -25873,7 +25873,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_agitate_anti_portugese_sentiment
 	icon = GFX_focus_GER_goal_Anti_Portugese_Sentiment
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_philip
 	}
@@ -25946,7 +25946,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_rebuild_the_gustav
 	icon = GFX_focus_GER_goal_Rebuild_the_Gustav
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_philip
 	}
@@ -26001,7 +26001,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_finishing_the_job
 	icon = GFX_focus_generic_columns_of_tanks
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_philip
 	}
@@ -26094,7 +26094,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_missing_ships
 	icon = GFX_focus_GGR_Missing_Ships
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_making_an_entrance
 	}
@@ -26153,7 +26153,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_give_schorner_a_taste_of_his_own_medicine
 	icon = GFX_focus_GGR_Give_Schorner_a_taste_of_his_own_medicine
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_finishing_the_job
 	}
@@ -26262,7 +26262,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_recruit_remaining_partisans
 	icon = GFX_focus_GER_great_wave
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_restoring_the_union
 	}
@@ -26306,7 +26306,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_communication_blackout
 	icon = GFX_focus_GER_blackest_of_ops
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_restoring_the_union
 	}
@@ -26372,7 +26372,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_allies_in_the_north
 	icon = GFX_focus_BSQ_basque
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_restoring_the_union
 	}
@@ -26470,7 +26470,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_loot_the_east
 	icon = GFX_focus_GGR_send_them_firebrands
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_allies_in_the_north
 	}
@@ -26516,7 +26516,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_go_west
 	icon = GFX_focus_generic_pillage
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_allies_in_the_north
 	}
@@ -26562,7 +26562,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_enemies_in_the_south
 	icon = GFX_focus_generic_reinforce_frontier
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_allies_in_the_north
 	}
@@ -28611,7 +28611,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_securing_france
 	icon = GFX_focus_GGR_Securing_france
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_blau3
 	}
@@ -28665,7 +28665,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_a_multi_front_invasion
 	icon = GFX_focus_GER_nazi_domination
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_securing_france
 	}
@@ -28735,7 +28735,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_burgundian_method
 	icon = GFX_focus_BRG_friends_in_high_places
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_blau3
 	}
@@ -28795,7 +28795,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fight_for_your_freedom
 	icon = GFX_focus_YUN_stand_up_and_fight
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_burgundian_method
 	}
@@ -28843,7 +28843,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_let_the_abwehr_run_wild
 	icon = GFX_focus_generic_the_best_guns_money_can_buy
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fight_for_your_freedom
 	}
@@ -28914,7 +28914,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_thinking_ahead
 	icon = GFX_focus_generic_anti_corruption
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fight_for_your_freedom
 	}
@@ -28963,7 +28963,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_north_african_connections
 	icon = GFX_focus_GGR_North_African_Connections
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_burgundian_method
 	}
@@ -29075,7 +29075,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_best_training_man_can_find
 	icon = GFX_focus_generic_experimental_training_methods
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_blau3
 	}
@@ -29135,7 +29135,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_from_alger_to_marrakech
 	icon = GFX_focus_generic_back_of_the_truck
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_best_training_man_can_find
 	}
@@ -29229,7 +29229,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_from_paris_to_madrid
 	icon = GFX_focus_generic_back_of_the_truck
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_best_training_man_can_find
 	}
@@ -29326,7 +29326,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_final_straw
 	icon = GFX_focus_IBR_end_to_iberia
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_north_african_connections
 		focus = GGR_let_the_abwehr_run_wild
@@ -29430,7 +29430,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_call_to_the_basques
 	icon = GFX_focus_BSQ_basque
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_final_straw
 	}
@@ -29522,7 +29522,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_call_to_the_catalans
 	icon = GFX_focus_CNT_a_new_catalonia
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_final_straw
 	}
@@ -29611,7 +29611,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_call_to_the_portugese
 	icon = GFX_focus_GGR_Call_to_the_Portugese
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_call_to_the_basques
 		focus = GGR_call_to_the_catalans
@@ -29741,7 +29741,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_but_no_one_answered
 	icon = GFX_focus_generic_embrace_totalitarianism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_call_to_the_portugese
 	}
@@ -29798,7 +29798,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_no_more_games
 	icon = GFX_focus_GER_pakt_wargames
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_but_no_one_answered
 	}
@@ -29916,7 +29916,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_raze_barcelona
 	icon = GFX_focus_generic_burn_them_all
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_no_more_games
 	}
@@ -29993,7 +29993,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_contain_the_terrorists
 	icon = GFX_focus_BRG_Turn_The_Key
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_raze_barcelona
 	}
@@ -30169,7 +30169,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_always_vigilant
 	icon = GFX_focus_generic_eternal_vigilance
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_raze_barcelona
 	}
@@ -30221,7 +30221,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_close_the_dam
 	icon = GFX_focus_GGR_Close_the_Dam
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_but_no_one_answered
 	}
@@ -30486,7 +30486,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_
 	icon = GFX_focus_GGR_german_soldiers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_rot
 	}
@@ -30532,7 +30532,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_mad_regent_of_russia
 	icon = GFX_focus_KOM_the_grand_regency
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_rot
 	}
@@ -30589,7 +30589,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_and_his_most_beloved_weapon
 	icon = GFX_focus_KOM_no_law_but_the_regents
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_mad_regent_of_russia
 	}
@@ -30630,7 +30630,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_into_hell_itself
 	icon = GFX_focus_GER_into_hell_itself
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_and_his_most_beloved_weapon
 	}
@@ -31207,7 +31207,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_an_unthinkable_opportunity
 	icon = GFX_focus_PRM_the_future_of_the_race
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_dishonorable_aryans
 	}
@@ -31280,7 +31280,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_isolate_them
 	icon = GFX_focus_generic_controlled_politics
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_an_unthinkable_opportunity
 	}
@@ -31487,7 +31487,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_their_new_trusted_weapons
 	icon = GFX_focus_generic_gas_soldier
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_our_old_trusted_generals
 	}
@@ -31533,7 +31533,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_reinforce_the_garrison
 	icon = GFX_focus_GGR_german_soldiers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_rot
 	}
@@ -31578,7 +31578,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_enlist_the_locals
 	icon = GFX_focus_GGR_enlist_locals
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_reinforce_the_garrison
 	}
@@ -31630,7 +31630,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_mercenary_army
 	icon = GFX_focus_GGR_russian_mercenaries
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_enlist_the_locals
 	}
@@ -31691,7 +31691,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_proud_sons_of_germania
 	icon = GFX_focus_GGR_germanys_finest
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_reinforce_the_garrison
 	}
@@ -31740,7 +31740,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_cornwalls_finest
 	icon = GFX_focus_GGR_cornwall_finest
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_proud_sons_of_germania
 	}
@@ -31808,7 +31808,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_army_is_ready
 	icon = GFX_focus_GGR_the_army_is_ready
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_mercenary_army
 		focus = GGR_cornwalls_finest
@@ -31859,7 +31859,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_renew_terror_bombings
 	icon = GFX_focus_GGR_renew_terror_bombings
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fall_rot
 	}
@@ -31996,7 +31996,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_send_in_the_firebrands
 	icon = GFX_focus_GGR_send_them_firebrands
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_renew_terror_bombings
 	}
@@ -32087,7 +32087,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_coordinated_rebellion
 	icon = GFX_focus_GGR_coordinated_rebelions
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_send_in_the_firebrands
 	}
@@ -32282,7 +32282,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fear_campaign
 	icon = GFX_focus_GGR_fear_campaign
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_renew_terror_bombings
 	}
@@ -32371,7 +32371,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_total_demoralization
 	icon = GFX_focus_GGR_total_demoralisation
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fear_campaign
 	}
@@ -32474,7 +32474,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_their_people_are_weak
 	icon = GFX_focus_GGR_weak_russians
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_total_demoralization
 		focus = GGR_coordinated_rebellion
@@ -32576,7 +32576,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_across_the_east_and_far_away
 	icon = GFX_focus_GER_expand_frontier
-	cost = 1.00
+	cost = 2
 	dynamic = yes
 	available = {
 		if = {
@@ -33299,7 +33299,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_first_domino
 	icon = GFX_focus_RUS_russia_superregional
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_across_the_east_and_far_away
 	}
@@ -33353,7 +33353,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_loot_the_factories
 	icon = GFX_focus_generic_pillage
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_first_domino
 	}
@@ -33436,7 +33436,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fight_the_insurgency
 	icon = GFX_focus_GGR_generic_major_war
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_first_domino
 	}
@@ -33486,7 +33486,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_find_some_friends
 	icon = GFX_focus_TYM_unity_foremost
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fight_the_insurgency
 	}
@@ -33544,7 +33544,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_searching_in_perm
 	icon = GFX_focus_generic_national_socialism
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_find_some_friends
 	}
@@ -33606,7 +33606,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_reestablish_the_roa
 	icon = GFX_focus_SAM_mechanization_of_the_roa
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_find_some_friends
 	}
@@ -33673,7 +33673,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_rush_to_the_urals
 	icon = GFX_focus_GGR_to_the_urals
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_across_the_east_and_far_away
 	}
@@ -33743,7 +33743,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_do_it_ourselves
 	icon = GFX_focus_GER_great_wave
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_rush_to_the_urals
 	}
@@ -33794,7 +33794,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_all_russian_penal_battalions
 	icon = GFX_focus_GGR_russian_batalions
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_rush_to_the_urals
 	}
@@ -33845,7 +33845,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_redevelop_the_roads
 	icon = GFX_focus_GGR_generic_construct_infrastructure
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_do_it_ourselves
 		focus = GGR_all_russian_penal_battalions
@@ -33948,7 +33948,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_take_the_people
 	icon = GFX_focus_GGR_take_the_people
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_rush_to_the_urals
 	}
@@ -34108,7 +34108,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_rebuild_the_aa_line
 	icon = GFX_focus_GGR_aa_line
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_take_the_people
 	}
@@ -34159,7 +34159,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_eyes_to_the_steppes
 	icon = GFX_focus_generic_remote_steppe
-	cost = 1.00
+	cost = 2
 	available = {
 		has_war = no
 	}
@@ -34276,7 +34276,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_man_vs_machine
 	icon = GFX_focus_generic_tank_warfare
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_eyes_to_the_steppes
 	}
@@ -34331,7 +34331,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_dont_look_back
 	icon = GFX_focus_generic_burn_it_down
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_man_vs_machine
 	}
@@ -34540,7 +34540,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_finish_them_off
 	icon = GFX_focus_GGR_across_the_east_and_far_away
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_across_the_east_and_far_away
 	}
@@ -34630,7 +34630,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_sow_the_seeds
 	icon = GFX_focus_GGR_sow_the_seeds
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_finish_them_off
 	}
@@ -34687,7 +34687,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_national_socialism_stands_triumphant
 	icon = GFX_focus_GER_autumn_in_germany
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_sow_the_seeds
 	}
@@ -34727,7 +34727,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_drive_them_into_the_sea
 	icon = GFX_focus_AKT_Russian_Flag_Tatters
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_finish_them_off
 	}
@@ -34774,7 +34774,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_threaten_the_japanese
 	icon = GFX_focus_GGR_focus_attack_japan
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_drive_them_into_the_sea
 	}
@@ -34818,7 +34818,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_end_of_the_rus
 	icon = GFX_focus_GGR_end_of_the_rus
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_national_socialism_stands_triumphant
 		focus = GGR_threaten_the_japanese
@@ -34994,7 +34994,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_over_the_sea
 	icon = GFX_focus_generic_battleship
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_gertrud
 	}
@@ -35055,7 +35055,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_build_up_the_balkans
 	icon = GFX_focus_GER_the_balkan_bulwark
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_over_the_sea
 	}
@@ -35215,7 +35215,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_storming_the_beaches
 	icon = GFX_focus_GGR_Storming_the_Beaches
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_build_up_the_balkans
 	}
@@ -35262,7 +35262,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_strike_their_industry
 	icon = GFX_focus_generic_bombs
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_build_up_the_balkans
 	}
@@ -35309,7 +35309,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_across_the_mountains
 	icon = GFX_focus_DRL_penetrate_the_mountain
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_gertrud
 	}
@@ -35363,7 +35363,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_efficient_use_of_supplies
 	icon = GFX_focus_generic_feed_the_soldiers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_across_the_mountains
 	}
@@ -35410,7 +35410,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fly_over_them
 	icon = GFX_focus_ITA_OLD_total_transport
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_efficient_use_of_supplies
 	}
@@ -35459,7 +35459,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_charge_over_them
 	icon = GFX_focus_generic_red_army
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_efficient_use_of_supplies
 	}
@@ -35506,7 +35506,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_crush_the_turks
 	icon = GFX_focus_GER_nazi_army_officers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_storming_the_beaches
 		focus = GGR_strike_their_industry
@@ -35654,7 +35654,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_kleinasien_secured
 	icon = GFX_focus_CHI_silence_the_hawks
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fund_jihad
 	}
@@ -40025,7 +40025,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_preparing_the_blow
 	icon = GFX_focus_GGR_preparing_the_blow
-	cost = 1.00
+	cost = 2.00
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40067,7 +40067,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_deploy_the_abwehr
 	icon = GFX_focus_generic_a_spy_in_every_command
-	cost = 1.00
+	cost = 2.00
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40105,7 +40105,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_match_their_spies
 	icon = GFX_focus_Goering_matching_their_spies
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40139,7 +40139,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_blow_for_blow
 	icon = GFX_focus_GER_blow_for_blow
-	cost = 1.00
+	cost = 2.00
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40171,7 +40171,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_strange_bedfellows
 	icon = GFX_focus_Goering_strange_bedfellows
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40207,7 +40207,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_meetings_in_the_night
 	icon = GFX_focus_GER_meetings_in_the_night
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40241,7 +40241,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_prepare_for_sabotage
 	icon = GFX_focus_Goering_Burgundy_Sabotage
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40275,7 +40275,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_map_out_the_silos
 	icon = GFX_focus_GER_map_out_the_silos
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40330,7 +40330,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_learn_their_secrets
 	icon = GFX_focus_GER_learn_their_secrets
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40364,7 +40364,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_blind_their_eyes
 	icon = GFX_focus_GER_blind_their_eyes
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40405,7 +40405,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_information_overload
 	icon = GFX_focus_GER_information_overload
-	cost = 1.00
+	cost = 2
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40488,7 +40488,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_absolute_nuclear_coverage
 	icon = GFX_focus_GER_Modern_Nuclear_Silos
-	cost = 1.00
+	cost = 2.00
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40607,7 +40607,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_it_is_their_turn_to_fear_the_dark
 	icon = GFX_focus_GER_it_is_their_turn_to_fear_the_dark
-	cost = 1.00
+	cost = 2.00
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -40918,7 +40918,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_an_iron_curtain
 	icon = GFX_focus_GER_an_iron_curtain
-	cost = 1.00
+	cost = 3
 	bypass = {
 		hidden_trigger = {
 			has_country_flag = GGR_BRG_went_hot
@@ -42504,7 +42504,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_flip_the_switch
 	icon = GFX_focus_DRL_penetrate_the_mountain
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_operation_alexander
 	}
@@ -43035,7 +43035,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_allies_in_the_farthest_places
 	icon = GFX_focus_INS_fully_indonesian_army
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_destabilize_the_sphere
 	}
@@ -43150,7 +43150,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_against_all_masters
 	icon = GFX_focus_JAP_baptism_by_fire
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_allies_in_the_farthest_places
 		focus = GGR_running_through_the_jungle
@@ -43179,7 +43179,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_dragon_rises
 	icon = GFX_focus_CHI_for_china
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_destabilize_the_sphere
 	}
@@ -43481,7 +43481,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_freedom_for_all_peoples_of_east_asia
 	icon = GFX_focus_UPO_we_die_for_freedom
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_dragon_rises
 	}
@@ -43533,7 +43533,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_strengthen_chinese_unity
 	icon = GFX_focus_YUN_for_china
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_freedom_for_all_peoples_of_east_asia
 	}
@@ -43599,7 +43599,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_against_the_mad_dog
 	icon = GFX_focus_generic_advanced_weapons
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_freedom_for_all_peoples_of_east_asia
 	}
@@ -43674,7 +43674,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_from_within
 	icon = GFX_focus_GRO_the_drums_echo
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_against_all_masters
 		focus = GGR_china_will_grow_larger
@@ -43907,7 +43907,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_into_the_mountains
 	icon = GFX_focus_YUN_mountain_people
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_through_the_steppes
 	}
@@ -44116,7 +44116,7 @@ shared_focus = { #GGR_mongolian_partisans
 shared_focus = {
 	id = GGR_secure_the_russias
 	icon = GFX_focus_RUS_far_east_war_siberia
-	cost = 1.00
+	cost = 2
 	allow_branch = {
 		has_country_flag = GER_war_plan_C
 		NOT = { is_in_faction_with = PRM }
@@ -44166,7 +44166,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_partisan_suppression
 	icon = GFX_focus_generic_stamp_down_on_partisans
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_secure_the_russias
 	}
@@ -44636,7 +44636,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_manchurian_depots
 	icon = GFX_focus_GER_Manchurian_Depots
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_old_breed
 		focus = GGR_fill_the_lines
@@ -44715,7 +44715,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_across_the_wastes
 	icon = GFX_focus_GRO_master_the_desert
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_manchurian_depots
 		focus = GGR_reclaim_your_birthright
@@ -44769,7 +44769,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_eclipse_the_rising_sun
 	icon = GER_GOR_Eclipse_the_Rising_Sun
-	cost = 1.00
+	cost = 3
 	available = {
 		NOT = {
 			has_war = yes
@@ -45287,7 +45287,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_seize_the_sphere
 	icon = GFX_focus_JAP_sphere_failing
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_eclipse_the_rising_sun
 	}
@@ -45317,7 +45317,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_starve_them_out
 	icon = GFX_focus_generic_risk_of_famine
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_seize_the_sphere
 	}
@@ -45363,7 +45363,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_burn_the_tinderboxes
 	icon = GFX_focus_generic_burning_house_village
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_eclipse_the_rising_sun
 	}
@@ -45395,7 +45395,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_unleash_the_SLBM
 	icon = GFX_focus_generic_hidden_menace_submarine
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_burn_the_tinderboxes
 	}
@@ -45425,7 +45425,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_only_clouds_remain
 	icon = GER_GOR_Only_Clouds_Remain
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_starve_them_out
 		focus = GGR_unleash_the_SLBM
@@ -45460,7 +45460,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_germanian_cherry_blosssoms
 	icon = GFX_focus_GER_germanian_cherry_blossoms
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_only_clouds_remain
 	}
@@ -45514,7 +45514,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_repurpose_the_kenpeitai
 	icon = GFX_focus_JAP_kenpeitai
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_germanian_cherry_blosssoms
 	}
@@ -45553,7 +45553,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_korea_question
 	icon = GFX_focus_GER_The_Korean_Question
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanian_cherry_blosssoms
 	}
@@ -45630,7 +45630,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_carve_it_up
 	icon = GFX_focus_GER_carve_it_up
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_repurpose_the_kenpeitai
 	}
@@ -45678,7 +45678,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_pacific_dominance
 	icon = GFX_focus_generic_air_and_naval_support
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_only_clouds_remain
 	}
@@ -45777,7 +45777,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_integrate_the_IJN
 	icon = GFX_focus_GER_integrate_the_ijn
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_pacific_dominance
 	}
@@ -45805,7 +45805,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_japanese_bases
 	icon = GFX_focus_generic_protect_the_air_bases
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_pacific_dominance
 	}
@@ -45928,7 +45928,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_eastern_naval_authority
 	icon = GFX_focus_Eastern_Naval_Authority
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_japanese_bases
 		focus = GGR_integrate_the_IJN
@@ -46138,7 +46138,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_break_the_unbroken_line
 	icon = GFX_focus_JAP_Exploit_the_Emperors_apathy
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_carve_it_up
 		focus = GGR_the_eastern_naval_authority
@@ -46407,7 +46407,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_island_hopping
 	icon = GFX_focus_GER_island_hopping
-	cost = 1.00
+	cost = 3
 	bypass = {
 		GGR_america_conquered = yes
 	}
@@ -46443,7 +46443,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_operation_hydra
 	icon = GFX_focus_GER_Operation_Hydra
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_america = yes
 	}
@@ -46481,7 +46481,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_battle_across_the_atlantic
 	icon = GFX_focus_GER_Super_Heavy_Battleships
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_america = yes
 	}
@@ -46559,7 +46559,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_swarm_their_skies
 	icon = GFX_focus_generic_helicopter_2
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_america = yes
 	}
@@ -46612,7 +46612,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_the_amerika_bomber
 	icon = GFX_focus_ANG_tactical_approach
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_america = yes
 	}
@@ -46667,7 +46667,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_review_american_geography
 	icon = GFX_focus_GER_review_american_geography
-	cost = 1.00
+	cost = 2
 	available = {
 		GGR_not_invaded_america = yes
 	}
@@ -46698,7 +46698,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_contact_the_amerikadeutscher_bund
 	icon = GFX_focus_GER_contact_the_bund
-	cost = 1.00
+	cost = 5
 	available = {
 		GGR_not_invaded_america = yes
 	}
@@ -46844,7 +46844,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_cut_off_their_reinforcements
 	icon = GFX_focus_generic_hidden_menace_submarine
-	cost = 1.00
+	cost = 2
 	bypass = {
 		GGR_america_conquered = yes
 	}
@@ -46877,7 +46877,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_cape_verde_launch_pad
 	icon = GFX_focus_generic_air_and_naval_support
-	cost = 1.00
+	cost = 2
 	available = {
 		any_country = {
 			is_in_faction_with = GER
@@ -46963,7 +46963,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_prepare_for_jungle_warfare
 	icon = GFX_focus_GRO_master_the_jungle
-	cost = 1.00
+	cost = 2
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -47393,7 +47393,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_operation_ikarus
 	icon = GFX_focus_operation_ikarus
-	cost = 1.00
+	cost = 3
 	available = {
 		if = {
 			limit = { is_ai = yes }
@@ -47579,7 +47579,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_their_last_best_hoped_dimmed
 	icon = GFX_focus_GER_their_last_best_hope_dimmed
-	cost = 1.00
+	cost = 5
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -47622,7 +47622,7 @@ shared_focus = {
 shared_focus = { # Final Part
 	id = GER_GOR_the_end_is_near
 	icon = GFX_focus_GER_GOR_end_war_plan
-	cost = 1.00
+	cost = 2
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -47661,7 +47661,7 @@ shared_focus = { # Final Part
 shared_focus = {
 	id = GER_GOR_army_marches_on
 	icon = GFX_focus_GER_GOR_army_time
-	cost = 1.00
+	cost = 3
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -47702,7 +47702,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_let_the_bombs_reign
 	icon = GFX_focus_GER_GOR_air_time_2
-	cost = 1.00
+	cost = 3
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -47743,7 +47743,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_germania_rules_the_waves
 	icon = GFX_focus_GER_GOR_kriegsmarine_best
-	cost = 1.00
+	cost = 3
 	completion_reward = {
 		if = {
 			limit = { has_global_flag = gwr_cn_proxy_buff }
@@ -47905,7 +47905,7 @@ shared_focus = { #SW
 shared_focus = {
 	id = GGR_finish_the_SS
 	icon = GFX_focus_GGR_purge_the_SS
-	cost = 1.00
+	cost = 2.00
 	allow_branch = {
 		has_country_flag = GGR_military_tree
 	}
@@ -48062,7 +48062,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_germanian_triumph
 	icon = GFX_focus_GGR_Germanian_triumph
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_strip_them_of_their_honor
 	}
@@ -48103,7 +48103,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_grenadiers
 	icon = GFX_focus_generic_quality_recruitment
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanian_triumph
 	}
@@ -48198,7 +48198,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_germanies_finest
 	icon = GFX_focus_GGR_germanys_finest
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_grenadiers
 	}
@@ -48235,7 +48235,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_intensive_training_regimen
 	icon = GFX_focus_generic_training_day_and_night
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanies_finest
 	}
@@ -48310,7 +48310,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_mobile_support_weapons
 	icon = GFX_focus_SBA_mobility_revisited
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_intensive_training_regimen
 	}
@@ -48356,7 +48356,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_knights_of_the_panzerkorps
 	icon = GFX_focus_knights_of_the_panzerkorps
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_grenadiers
 	}
@@ -48398,7 +48398,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_armor_every_grenadier
 	icon = GFX_focus_Armour_every_Grenadier
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_knights_of_the_panzerkorps
 	}
@@ -48434,7 +48434,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_legacy_of_the_ghost_division
 	icon = GFX_focus_GER_smoke_them_out
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_armor_every_grenadier
 	}
@@ -48472,7 +48472,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_volksgrenadiers
 	icon = GFX_focus_GGR_volksgrenadiers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanian_triumph
 	}
@@ -48549,7 +48549,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_quality_of_quantity
 	icon = GFX_focus_generic_quantity_recruitment
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_volksgrenadiers
 	}
@@ -48589,7 +48589,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_gun_in_every_hand
 	icon = GFX_focus_SAM_german_arms
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_quality_of_quantity
 	}
@@ -48625,7 +48625,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_citizenship_through_service
 	icon = GFX_focus_GER_the_new_draft
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_gun_in_every_hand
 	}
@@ -48681,7 +48681,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_shock_and_awe
 	icon = GFX_focus_generic_combined_arms
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_volksgrenadiers
 	}
@@ -48719,7 +48719,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_gun_for_every_meter
 	icon = GFX_focus_MAG_preliminary_arming
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_shock_and_awe
 	}
@@ -48759,7 +48759,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_grenadier_panzer_operations
 	icon = GFX_focus_generic_tour_the_panzer_fleet
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_gun_for_every_meter
 	}
@@ -48797,7 +48797,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_restore_the_armies_grandeur
 	icon = GFX_focus_Restore_the_armies_granduer
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanian_triumph
 	}
@@ -48838,7 +48838,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_rebuild_the_prussian_staff_college
 	icon = GFX_focus_GER_prussias_glory
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_restore_the_armies_grandeur
 	}
@@ -48884,7 +48884,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_cuff_titles_and_new_uniforms
 	icon = GFX_focus_COG_gain_some_expertise
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_rebuild_the_prussian_staff_college
 	}
@@ -48930,7 +48930,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_end_political_interfearance
 	icon = GFX_focus_generic_controlled_politics
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_cuff_titles_and_new_uniforms
 	}
@@ -48975,7 +48975,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_masters_of_the_world
 	icon = GFX_focus_Masters_of_the_world
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_grenadier_panzer_operations
 		focus = GGR_citizenship_through_service
@@ -49057,7 +49057,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_pride_of_the_reich
 	icon = GFX_focus_GER_pride_of_the_reich
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanian_triumph
 	}
@@ -49098,7 +49098,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_strike_like_lightning
 	icon = GFX_focus_GER_strike_like_lightning
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_pride_of_the_reich
 	}
@@ -49153,7 +49153,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_higher_faster_better
 	icon = GFX_focus_GER_planes_imperial
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_strike_like_lightning
 	}
@@ -49194,7 +49194,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_destruction_of_nations
 	icon = GFX_focus_GGR_destroyers_of_nations
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_higher_faster_better
 	}
@@ -49253,7 +49253,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_barons_children
 	icon = GFX_focus_GER_Barons_Children
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_pride_of_the_reich
 	}
@@ -49314,7 +49314,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fighters_without_equal
 	icon = GFX_focus_GGR_fighters_without_equal
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_barons_children
 	}
@@ -49367,7 +49367,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_knights_of_the_sky
 	icon = GFX_focus_GGR_knights_of_the_sky
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fighters_without_equal
 	}
@@ -49408,7 +49408,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_fallschrimjaeger_ascendant
 	icon = GFX_focus_GGR_Prepare_the_Fallschirmjagers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_pride_of_the_reich
 	}
@@ -49453,7 +49453,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_new_gunships
 	icon = GFX_focus_generic_helicopter_1
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_fallschrimjaeger_ascendant
 	}
@@ -49502,7 +49502,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_Assume_spec_ops_burden
 	icon = GFX_focus_GER_simple_test
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_new_gunships
 	}
@@ -49555,7 +49555,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_walkurentruppen
 	icon = GFX_focus_Walkurentruppen
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_pride_of_the_reich
 	}
@@ -49610,7 +49610,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_parachute_is_obsolete
 	icon = GFX_focus_generic_helicopter_3
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_walkurentruppen
 	}
@@ -49659,7 +49659,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_over_any_ground_break_any_foe
 	icon = GFX_focus_YUN_mountain_people
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_parachute_is_obsolete
 	}
@@ -49699,7 +49699,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_strategic_defence
 	icon = GFX_focus_GER_social_engineering
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_germanian_triumph
 	}
@@ -49742,7 +49742,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_repair_the_reichs_defences
 	icon = GFX_focus_GER_industrial_revitalization
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_strategic_defence
 	}
@@ -49787,7 +49787,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_modernise_the_seigfreid_line
 	icon = GFX_focus_GER_Modernise_the_Seigfreid_Line
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_repair_the_reichs_defences
 	}
@@ -50131,7 +50131,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_modernise_the_fuhrerbunker
 	icon = GFX_focus_GER_Modernise_the_Fuhrerbunker
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_modernise_the_seigfreid_line
 	}
@@ -50285,7 +50285,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_duck_and_cover
 	icon = GFX_focus_GER_Duck_and_Cover
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_crisis_response_teams
 	}
@@ -50319,7 +50319,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_tighten_atomic_security
 	icon = GFX_focus_GER_notstandsrecht
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_strategic_defence
 	}
@@ -50362,7 +50362,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_new_silos
 	icon = GFX_focus_GER_modern_nuclear_silos
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_tighten_atomic_security
 	}
@@ -50410,7 +50410,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_new_missile_designs
 	icon = GFX_focus_generic_new_missile_designs
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_new_silos
 	}
@@ -50488,7 +50488,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_safeguard_the_volk
 	icon = GFX_focus_generic_reinforce_frontier
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_new_missile_designs
 	}
@@ -50541,7 +50541,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_review_the_fleet
 	icon = GFX_focus_GER_can_we_trust_the_kriegsmarine
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GGR_germanian_triumph
 	}
@@ -50614,7 +50614,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_gut_the_hulks
 	icon = GFX_focus_GER_Gut_the_Hulks
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_review_the_fleet
 	}
@@ -50656,7 +50656,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_mass_conversion_to_aircraft_carriers
 	icon = GFX_focus_GER_Mass_Conversion
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_gut_the_hulks
 	}
@@ -50701,7 +50701,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_recycle_the_steel
 	icon = GFX_focus_generic_modern_construction_equipment_yellow
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_gut_the_hulks
 	}
@@ -50746,7 +50746,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_revive_plan_z
 	icon = GFX_focus_GGR_revive_plan_z
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_review_the_fleet
 	}
@@ -50791,7 +50791,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_modernise_the_fleet
 	icon = GFX_focus_GGR_modernize_the_fleet
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_review_the_fleet
 	}
@@ -50833,7 +50833,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_no_such_thing_as_obsolete
 	icon = GFX_focus_GGR_no_such_thing_as_obsolete
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_modernise_the_fleet
 	}
@@ -50882,7 +50882,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_atlantic_veterans
 	icon = GFX_focus_GER_Atlantic_Veterans
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_modernise_the_fleet
 	}
@@ -50925,7 +50925,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_challenge_the_USN_and_the_IJN
 	icon = GFX_focus_GGR_challange_the_USN_and_the_IJN
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_revive_plan_z
 	}
@@ -50983,7 +50983,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_match_them
 	icon = GFX_focus_GGR_match_them
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_challenge_the_USN_and_the_IJN
 	}
@@ -51160,7 +51160,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_carrier_for_carrier
 	icon = GFX_focus_generic_carrier_warfare
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_match_them
 	}
@@ -51215,7 +51215,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_battleship_for_battleship
 	icon = GFX_focus_generic_battleship
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_match_them
 	}
@@ -51270,7 +51270,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_cruiser_for_cruiser
 	icon = GFX_focus_GER_cruiser_for_cruiser
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_match_them
 	}
@@ -51325,7 +51325,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_german_armada
 	icon = GFX_focus_GER_fleet_pride
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_cruiser_for_cruiser
 	}
@@ -51388,7 +51388,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_the_ringhorn_doctrine
 	icon = GFX_focus_GER_The_Ringhorn_Doctrine
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_challenge_the_USN_and_the_IJN
 	}
@@ -51631,7 +51631,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_supercarriers
 	icon = GFX_focus_GER_Super_Carriers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_ringhorn_doctrine
 	}
@@ -51684,7 +51684,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_superheavy_battleships
 	icon = GFX_focus_GER_Super_Heavy_Battleships
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_ringhorn_doctrine
 	}
@@ -51727,7 +51727,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_their_battleships_are_our_cruisers
 	icon = GFX_focus_GER_Their_Battleships_Are_Our_Cruisers
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_the_ringhorn_doctrine
 	}
@@ -51780,7 +51780,7 @@ shared_focus = {
 shared_focus = {
 	id = GGR_German_leviathans
 	icon = GFX_focus_GER_german_leviathans
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GGR_their_battleships_are_our_cruisers
 	}
@@ -51845,7 +51845,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_a_new_age_of_science
 	icon = GFX_focus_GGR_a_new_age_of_science
-	cost = 1.00
+	cost = 2
 	x = -43
 	y = 0
 	allow_branch = {
@@ -51881,7 +51881,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_founding_the_GGRCSI
 	icon = GFX_focus_GER_social_engineering
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_a_new_age_of_science
 	}
@@ -51918,7 +51918,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_purge_the_academia
 	icon = GFX_focus_generic_cross_examination
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_a_new_age_of_science
 	}
@@ -51952,7 +51952,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_lets_get_down_to_work
 	icon =  GFX_focus_generic_academic_investment
-	cost = 1.00
+	cost = 4
 	prerequisite = {
 		focus = GER_GOR_purge_the_academia
 	}
@@ -51998,7 +51998,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_Militarwissenschaft
 	icon = GFX_focus_GER_wunderwaffe
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_lets_get_down_to_work
 	}
@@ -52050,7 +52050,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_weapons_of_the_fourth_weltkrieg
 	icon = GFX_focus_generic_bombs
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_Militarwissenschaft
 	}
@@ -52088,7 +52088,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_away_with_feltgrau
 	icon = GFX_focus_GER_away_with_the_feldgrau
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_weapons_of_the_fourth_weltkrieg
 	}
@@ -52114,7 +52114,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_guns_of_the_future
 	icon = GFX_focus_GER_guns_for_the_future
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_weapons_of_the_fourth_weltkrieg
 	}
@@ -52228,7 +52228,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_redevelop_the_arsenal
 	icon = GFX_focus_GER_military_garbage
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_away_with_feltgrau
 	}
@@ -52257,7 +52257,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_flying_machines
 	icon = GFX_focus_COG_helicopter_combat
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_redevelop_the_arsenal
 	}
@@ -52297,7 +52297,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_a_new_tool_for_the_infantry
 	icon = GFX_focus_generic_helicopter_2
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_flying_machines
 	}
@@ -52337,7 +52337,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_to_carry
 	icon = GFX_focus_BOR_Schwarze_Adler
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_a_new_tool_for_the_infantry
 	}
@@ -52379,7 +52379,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_to_fight
 	icon = GFX_focus_generic_helicopter_3
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_a_new_tool_for_the_infantry
 	}
@@ -52419,7 +52419,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_bigger_better_stronger
 	icon = GFX_focus_GER_honor_the_war
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_Militarwissenschaft
 	}
@@ -52451,7 +52451,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_the_engine
 	icon = GFX_focus_GER_liger_engine
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_bigger_better_stronger
 	}
@@ -52477,7 +52477,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_the_armor
 	icon = GFX_focus_GER_liger_armor
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_the_engine
 	}
@@ -52503,7 +52503,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_the_gun
 	icon = GFX_focus_GER_liger_gun
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_the_armor
 	}
@@ -52575,7 +52575,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_das_liger
 	icon = GFX_focus_GER_das_liger
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_are_we_missing_something
 	}
@@ -52645,7 +52645,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_Volkswissenschaft
 	icon = GFX_focus_GER_industrial_revitalization
-	cost = 1.00
+	cost = 2
 	prerequisite = {
 		focus = GER_GOR_lets_get_down_to_work
 	}
@@ -52697,7 +52697,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_the_power_of_the_atom
 	icon = GFX_focus_GER_Nuclear_Reactor_Plans
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_Volkswissenschaft
 	}
@@ -52735,7 +52735,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_infrastructure_planning
 	icon = GFX_focus_KOM_infrastructure_repair_act
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_the_power_of_the_atom
 	}
@@ -52872,7 +52872,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_electronics_research
 	icon = GFX_focus_GER_invest_in_the_future
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_the_power_of_the_atom
 	}
@@ -52969,7 +52969,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_atomic_planning
 	icon = GFX_focus_GER_academia_generic
-	cost = 1.00
+	cost = 3
 	prerequisite = {
 		focus = GER_GOR_infrastructure_planning
 	}
@@ -53001,7 +53001,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_make_them_grow_like_mushrooms
 	icon = GFX_focus_generic_nuclear_power
-	cost = 1.00
+	cost = 4
 	prerequisite = {
 		focus = GER_GOR_atomic_planning
 	}
@@ -53031,7 +53031,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_biology_in_application
 	icon = GFX_focus_GER_were_all_german
-	cost = 1.00
+	cost = 4
 	prerequisite = {
 		focus = GER_GOR_Volkswissenschaft
 	}
@@ -53068,7 +53068,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_for_the_plants
 	icon = GFX_focus_generic_plantations_beckon
-	cost = 1.00
+	cost = 4
 	prerequisite = {
 		focus = GER_GOR_biology_in_application
 	}
@@ -53109,7 +53109,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_and_the_troops
 	icon = GFX_focus_GER_experimenting_on_soldiers
-	cost = 1.00
+	cost = 4
 	prerequisite = {
 		focus = GER_GOR_biology_in_application
 	}
@@ -53186,7 +53186,7 @@ shared_focus = {
 shared_focus = {
 	id = GER_GOR_perfection
 	icon = GFX_focus_GER_aryan_supremacy
-	cost = 1.00
+	cost = 5
 	prerequisite = {
 		focus = GER_GOR_what_about_the_water
 	}
