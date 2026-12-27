@@ -5579,7 +5579,7 @@ shared_focus = {
 shared_focus = {
 	id = GWR_CN_luftwaffe_old_guard
 	icon = GFX_focus_generic_air_training_program
-	cost = 3.00
+	cost = 1.00
 	allow_branch = {
 		has_global_flag = gwr_cn_proxy_buff
 	}
@@ -5607,7 +5607,7 @@ shared_focus = {
 shared_focus = {
 	id = GWR_CN_seize_the_arsenals
 	icon = GFX_focus_generic_rifles_guns_cannons
-	cost = 3.00
+	cost = 1.00
 	allow_branch = {
 		has_global_flag = gwr_cn_proxy_buff
 	}
@@ -5643,7 +5643,7 @@ shared_focus = {
 shared_focus = {
 	id = GWR_CN_address_the_nation
 	icon = GFX_focus_generic_broadcast_propaganda
-	cost = 3.00
+	cost = 1.00
 	allow_branch = {
 		has_global_flag = gwr_cn_proxy_buff
 	}
@@ -5664,7 +5664,7 @@ shared_focus = {
 shared_focus = {
 	id = GWR_CN_levelled_flak
 	icon = GFX_focus_GGR_aa_line
-	cost = 3.00
+	cost = 1.00
 	allow_branch = {
 		has_global_flag = gwr_cn_proxy_buff
 	}
@@ -5688,7 +5688,7 @@ shared_focus = {
 shared_focus = {
 	id = GWR_CN_rubble_line
 	icon = GFX_focus_generic_fortify_city
-	cost = 3.00
+	cost = 1.00
 	allow_branch = {
 		has_global_flag = gwr_cn_proxy_buff
 	}
@@ -5706,7 +5706,7 @@ shared_focus = {
 shared_focus = {
 	id = GWR_CN_plunder_to_feed_the_war
 	icon = GFX_focus_generic_gold_bars
-	cost = 3.00
+	cost = 1.00
 	allow_branch = {
 		has_global_flag = gwr_cn_proxy_buff
 	}
